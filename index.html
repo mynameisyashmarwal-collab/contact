@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        /* --- Basic Reset & Font --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #e9e9e9;
+            margin: 0;
+            padding: 20px;
+        }
+        * {
+            box-sizing: border-box;
+        }
+
+        /* --- Container Styling --- */
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            border-radius: 8px;
+            background-color: #f2f2f2;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* --- Heading Styling --- */
+        h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        /* --- Form Element Styling --- */
+        input[type=text], input[type=email], input[type=tel], select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            margin-top: 6px;
+            margin-bottom: 16px;
+            resize: vertical;
+            font-family: inherit; /* Inherit body font */
+        }
+        
+        textarea {
+            height: 150px;
+        }
+
+        label {
+            color: #555;
+            font-weight: bold;
+        }
+
+        /* --- Submit Button Styling --- */
+        input[type=submit] {
+            background-color: #04AA6D;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type=submit]:hover {
+            background-color: #45a049;
+        }
+        
+        /* --- Honeypot for Spam Protection --- */
+        .honeypot {
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h3>Contact Us</h3>
+        <form action="https://api.web3forms.com/submit" method="POST">
+
+            <input type="hidden" name="access_key" value="544cae3d-c0fa-4140-b634-8665eea443c7">
+
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="Your name.." required>
+
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Your last name.." required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your email.." required>
+
+            <label for="phone">Phone Number (Optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number..">
+
+            <label for="subject">Message</label>
+            <textarea id="subject" name="message" placeholder="Write something.." required></textarea>
+
+            <input type="checkbox" name="botcheck" class="honeypot" style="display: none;">
+
+            <input type="hidden" name="subject" value="New Contact Form Submission from your Website">
+            <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+
+            <input type="submit" value="Submit Form">
+
+        </form>
+    </div>
+
+</body>
+</html>
